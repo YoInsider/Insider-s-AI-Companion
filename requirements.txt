@@ -1,0 +1,7 @@
+google-genai
+PyQt6
+edge-tts
+pygame-ce
+mss
+pillow
+python-dotenv
